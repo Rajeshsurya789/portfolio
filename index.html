@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f5f7f8">
+    <meta name="theme-color" content="#f7f8fc">
     <meta
       name="description"
       content="Portfolio of J Rajesh Surya, an aspiring software developer and AI/ML researcher."
@@ -44,9 +44,9 @@
       <section class="hero section-shell" id="home">
         <div class="hero-copy">
           <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</p>
-          <h1>Building thoughtful<br>solutions with <span>technology.</span></h1>
+          <h1>Hello, I'm<br><span class="hero-name">Rajesh Surya</span><br><span class="hero-role">Software Developer</span></h1>
           <p class="hero-intro">
-            I'm <strong>J Rajesh Surya</strong>, <span id="profile-role">an aspiring software developer</span> with a
+            I'm <strong>J Rajesh Surya</strong>, an aspiring software developer with a
             postgraduate background in computer science and a keen interest in AI/ML.
             I enjoy turning research ideas into useful, understandable applications.
           </p>
@@ -64,17 +64,21 @@
             <a href="https://www.linkedin.com/in/j-rajesh-surya-4b6999236" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
             <a href="mailto:rajesh789surya@gmail.com">Email <span aria-hidden="true">↗</span></a>
           </div>
+          <div class="hero-highlights" aria-label="Portfolio highlights">
+            <div><strong>02</strong><span>RESEARCH PROJECTS</span></div>
+            <div><strong>02</strong><span>IEEE PUBLICATIONS</span></div>
+            <div><strong>9.21</strong><span>M.TECH CGPA</span></div>
+          </div>
         </div>
         <div class="hero-visual" aria-label="Profile photo and introduction">
           <div class="orbit orbit-one"></div>
           <div class="orbit orbit-two"></div>
+          <div class="hero-glow" aria-hidden="true"></div>
           <div class="hero-card">
-            <div class="card-topline"><span>PROFILE / 2026</span><span class="card-spark" aria-hidden="true">✳</span></div>
+            <div class="card-topline"><span>HELLO, WORLD! <span class="card-spark" aria-hidden="true">✳</span></span><span>HYDERABAD · IN</span></div>
             <!-- Replace this placeholder's src with your photo, e.g. assets/rajesh.jpg. -->
             <img class="portrait-image" src="assets/profile-placeholder.svg" alt="Illustrated profile-photo placeholder; replace with your portrait">
-            <p class="portrait-name">J. Rajesh Surya</p>
-            <p class="portrait-role">Software developer · AI/ML</p>
-            <div class="card-bottomline"><span>COMPUTER SCIENCE</span><span>INDIA · IST</span></div>
+            <div class="portrait-caption"><div><p class="portrait-name">J. Rajesh Surya</p><p class="portrait-role">Software developer · AI/ML</p></div><span class="portrait-arrow" aria-hidden="true">↗</span></div>
           </div>
           <span class="float-tag tag-ai">AI / ML</span>
           <span class="float-tag tag-build">LEARN · BUILD · SHARE</span>
@@ -118,7 +122,7 @@
             </a>
           </div>
           <div class="project-grid">
-            <article class="project-card project-card-dark" data-reveal>
+            <article class="project-card project-card-dark" data-reveal data-tilt>
               <div class="project-meta"><span>01 / CONTENT SAFETY</span><span>2025</span></div>
               <div class="project-art moderation-art" aria-hidden="true">
                 <div class="moderation-window">
@@ -144,7 +148,7 @@
               </div>
             </article>
 
-            <article class="project-card project-card-light" data-reveal>
+            <article class="project-card project-card-light" data-reveal data-tilt>
               <div class="project-meta"><span>02 / HEALTHCARE AI</span><span>2026</span></div>
               <div class="project-art mri-art" aria-hidden="true">
                 <div class="mri-scan scan-a"></div><div class="mri-scan scan-b"></div><div class="mri-scan scan-c"></div>
@@ -210,14 +214,22 @@
           </div>
           <div class="education-list">
             <article class="education-item" data-reveal>
-              <span class="education-date">2024 — 2026</span>
-              <div><h3>Master of Technology, Computer Science &amp; Engineering</h3><p>2024–2026 · CGPA 9.21 / 10</p></div>
-              <span class="education-mark">M.Tech</span>
+              <span class="education-dot" aria-hidden="true"></span>
+              <div class="education-card">
+                <div class="education-card-top"><span class="education-date">2024 — 2026</span><span class="education-mark">POSTGRADUATE</span></div>
+                <h3>Master of Technology</h3>
+                <p class="education-field">Computer Science &amp; Engineering</p>
+                <div class="education-card-bottom"><span>CGPA</span><strong>9.21 <small>/ 10</small></strong></div>
+              </div>
             </article>
             <article class="education-item" data-reveal>
-              <span class="education-date">2019 — 2023</span>
-              <div><h3>Bachelor of Technology, Computer Science &amp; Engineering</h3><p>CGPA 7.09 / 10</p></div>
-              <span class="education-mark">B.Tech</span>
+              <span class="education-dot" aria-hidden="true"></span>
+              <div class="education-card">
+                <div class="education-card-top"><span class="education-date">2019 — 2023</span><span class="education-mark">UNDERGRADUATE</span></div>
+                <h3>Bachelor of Technology</h3>
+                <p class="education-field">Computer Science &amp; Engineering</p>
+                <div class="education-card-bottom"><span>CGPA</span><strong>7.09 <small>/ 10</small></strong></div>
+              </div>
             </article>
           </div>
         </div>
@@ -225,28 +237,32 @@
 
       <section class="contact-section section-shell" id="contact">
         <div class="contact-heading">
-          <p class="eyebrow">HAVE AN OPPORTUNITY OR AN IDEA?</p>
+          <p class="eyebrow">LET'S CONNECT</p>
           <h2>Contact <span>Me</span></h2>
-          <p>Have a question or want to work together? Send me a message.</p>
+          <p>Have an opportunity, a question, or an idea? My inbox is open.</p>
         </div>
         <div class="contact-layout">
           <aside class="contact-info" aria-label="Contact information">
+            <p class="contact-panel-eyebrow">SAY HELLO</p>
+            <h3 class="contact-panel-title">Let's start a<br>conversation<span>.</span></h3>
+            <p class="contact-panel-copy">I'm looking forward to hearing from you. Reach out and let's see what we can create together.</p>
             <div class="contact-info-item">
               <span class="contact-icon" aria-hidden="true">⌖</span>
               <div><h3>Location</h3><p>Hyderabad, Telangana</p></div>
             </div>
             <div class="contact-info-item">
-              <span class="contact-icon" aria-hidden="true">✉</span>
+              <span class="contact-icon" aria-hidden="true">↗</span>
               <div><h3>Email me</h3><a href="mailto:rajesh789surya@gmail.com">rajesh789surya@gmail.com</a></div>
             </div>
             <div class="contact-socials">
               <h3>Socials</h3>
-              <a href="https://www.linkedin.com/in/j-rajesh-surya-4b6999236" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-              <a href="https://github.com/Rajeshsurya789" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-              <a href="https://drive.google.com/file/d/1QGLOgAzwJxFsCiOGwY9dR8HD_WS4B1pL/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Résumé <span aria-hidden="true">↗</span></a>
+              <a class="social-icon" href="https://www.linkedin.com/in/j-rajesh-surya-4b6999236" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a class="social-icon" href="https://github.com/Rajeshsurya789" target="_blank" rel="noopener noreferrer" aria-label="GitHub">gh</a>
+              <a class="social-icon" href="https://drive.google.com/file/d/1QGLOgAzwJxFsCiOGwY9dR8HD_WS4B1pL/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="Résumé">CV</a>
             </div>
           </aside>
-          <form class="contact-form" id="contact-form">
+          <form class="contact-form" id="contact-form" action="mailto:rajesh789surya@gmail.com" method="get" enctype="text/plain">
+            <p class="form-eyebrow">SEND A MESSAGE</p>
             <div class="form-row">
               <label>Full Name<input name="name" type="text" autocomplete="name" placeholder="Your name" required></label>
               <label>Email Address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
@@ -254,8 +270,8 @@
             <label>Subject<input name="subject" type="text" placeholder="What would you like to discuss?" required></label>
             <label>Your Message<textarea name="message" rows="5" placeholder="Write your message..." required></textarea></label>
             <div class="form-submit-row">
-              <button class="button button-primary" type="submit">Send Me Message <span aria-hidden="true">↗</span></button>
-              <p class="form-note" id="form-note" role="status">This opens your email app so you can review and send your message.</p>
+              <button class="button button-primary send-button" type="submit">Send Message <span aria-hidden="true">↗</span></button>
+              <p class="form-note" id="form-note" role="status">Your email app will open with your message ready to send.</p>
             </div>
           </form>
         </div>

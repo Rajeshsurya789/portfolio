@@ -17,12 +17,6 @@ navLinks?.querySelectorAll("a").forEach((link) => {
 const currentYear = document.querySelector("#current-year");
 if (currentYear) currentYear.textContent = String(new Date().getFullYear());
 
-const profileRole = document.querySelector("#profile-role");
-if (profileRole) {
-  // For an academic career path later, change this to "an aspiring Assistant Professor".
-  profileRole.textContent = "an aspiring software developer";
-}
-
 const revealItems = document.querySelectorAll("[data-reveal]");
 if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   document.body.classList.add("motion-ready");
@@ -35,6 +29,23 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
     });
   }, { threshold: 0.12 });
   revealItems.forEach((item) => revealObserver.observe(item));
+}
+
+if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+  document.querySelectorAll("[data-tilt]").forEach((card) => {
+    card.addEventListener("pointermove", (event) => {
+      const bounds = card.getBoundingClientRect();
+      const x = (event.clientX - bounds.left) / bounds.width;
+      const y = (event.clientY - bounds.top) / bounds.height;
+      card.style.setProperty("--tilt-x", `${(0.5 - y) * 4}deg`);
+      card.style.setProperty("--tilt-y", `${(x - 0.5) * 5}deg`);
+    });
+
+    card.addEventListener("pointerleave", () => {
+      card.style.setProperty("--tilt-x", "0deg");
+      card.style.setProperty("--tilt-y", "0deg");
+    });
+  });
 }
 
 const contactForm = document.querySelector("#contact-form");

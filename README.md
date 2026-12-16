@@ -15,7 +15,7 @@ After enabling GitHub Pages for this repository (Settings → Pages → Build an
 - Edit `styles.css` to change the colors, layout, and hover/scroll animations.
 - The contact form is static-site friendly: submitting it opens the visitor's email application with the message addressed to `rajesh789surya@gmail.com`; it does not send mail automatically.
 - The résumé button points to the Google Drive file shared by the portfolio owner. Keep its sharing setting on **Anyone with the link** for visitors to access it.
-- The hero role is set in `script.js`. Update it there for an academic role such as Assistant Professor.
+- Update the hero heading and role in `index.html`; use the portfolio copy there if you later want to describe an academic role such as Assistant Professor.
 - Push changes to `main`; the GitHub Actions workflow deploys them automatically.
 
 The README is repository documentation and does not appear on the portfolio website. It is safe to remove if you prefer, but keeping it gives you a quick guide to making future edits.
