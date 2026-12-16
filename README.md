@@ -4,7 +4,7 @@ A responsive personal portfolio built with plain HTML, CSS, and JavaScript and d
 
 ## Live site
 
-Once the Pages workflow completes, the site is available at:
+After enabling GitHub Pages for this repository (Settings → Pages → Build and deployment → GitHub Actions) and the Pages workflow completes, the site is available at:
 
 <https://rajeshsurya789.github.io/portfolio/>
 
