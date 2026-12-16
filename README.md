@@ -10,10 +10,7 @@ After enabling GitHub Pages for this repository (Settings → Pages → Build an
 
 ## Updating the portfolio
 
-- Edit `index.html` to update the profile, projects, publications, education, contact details, and links.
-- Replace `assets/profile-placeholder.svg` with your own photo, or update the `src` of `.portrait-image` in `index.html` to your photo path. For example, add `assets/rajesh.jpg` and use `src="assets/rajesh.jpg"`.
-- Edit `styles.css` to change the colors, layout, and hover/scroll animations.
-- The contact form is static-site friendly: submitting it opens the visitor's email application with the message addressed to `rajesh789surya@gmail.com`; it does not send mail automatically.
+
 - The résumé button points to the Google Drive file shared by the portfolio owner. Keep its sharing setting on **Anyone with the link** for visitors to access it.
 - Update the hero heading and role in `index.html`; use the portfolio copy there if you later want to describe an academic role such as Assistant Professor.
 - Push changes to `main`; the GitHub Actions workflow deploys them automatically.
