@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-labelledby="title description">
+  <title id="title">Profile photo placeholder</title>
+  <desc id="description">A soft teal illustration of a person in front of an abstract background. Replace this file with a portrait.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#dff3ef"/>
+      <stop offset="1" stop-color="#b9ded7"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#238e82"/>
+      <stop offset="1" stop-color="#17685f"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="520" fill="url(#background)"/>
+  <circle cx="506" cy="104" r="85" fill="#ffffff" opacity=".34"/>
+  <circle cx="118" cy="394" r="116" fill="#ffffff" opacity=".24"/>
+  <path d="M92 520c13-107 96-168 228-168s215 61 228 168" fill="url(#shirt)"/>
+  <path d="M213 161c0-63 46-109 107-109s107 46 107 109v65c0 65-48 114-107 114s-107-49-107-114z" fill="#c98f71"/>
+  <path d="M204 182c-6-94 44-145 119-145 78 0 127 53 114 155l-17-25-10-66c-50 13-98 5-147-15l-31 45z" fill="#263d43"/>
+  <path d="M249 243c16 13 34 19 53 19s37-6 53-19" fill="none" stroke="#965f50" stroke-linecap="round" stroke-width="6"/>
+  <circle cx="274" cy="198" r="6" fill="#263d43"/>
+  <circle cx="361" cy="198" r="6" fill="#263d43"/>
+  <path d="M291 297l29 18 29-18" fill="#ffffff" opacity=".8"/>
+  <rect x="18" y="18" width="604" height="484" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".65" stroke-width="2"/>
+</svg>
