@@ -385,9 +385,11 @@ body {
 .contact-info-item a:hover { color: #81eee0; }
 .contact-socials { padding-top: 15px; border-color: rgba(255, 255, 255, .15); }
 .contact-socials h3 { margin-bottom: 10px; }
-.social-icon { display: inline-grid !important; width: 50px; height: 33px; margin: 0 4px 0 0 !important; place-items: center; border: 1px solid rgba(255, 255, 255, .24); border-radius: 40%; color: white !important; font: 600 9px var(--mono) !important; transition: transform .25s ease, background .25s ease, box-shadow .25s ease; }
-.social-icon svg { display: block; width: 16px; height: 16px; fill: currentColor; }
-.social-icon:hover { transform: translateY(-4px); background: rgba(118, 84, 232, .45); box-shadow: 0 0 18px rgba(118, 84, 232, .45); }
+.social-links { display: flex; align-items: center; gap: 11px; }
+.social-icon { display: grid !important; width: 42px; height: 42px; margin: 0 !important; place-items: center; border: 1px solid rgba(154, 235, 231, .38); border-radius: 50%; background: rgba(255, 255, 255, .08); color: #e7fbff !important; font: 600 12px var(--mono) !important; box-shadow: inset 0 0 12px rgba(104, 221, 225, .07); transition: transform .25s ease, border-color .25s ease, background .25s ease, box-shadow .25s ease; }
+.social-icon svg { display: block; width: 20px; height: 20px; fill: currentColor; }
+.social-icon svg text { fill: currentColor; font: 700 17px Arial, sans-serif; }
+.social-icon:hover { transform: translateY(-4px); border-color: #9af4ed; background: linear-gradient(145deg, rgba(118, 84, 232, .55), rgba(10, 156, 146, .45)); box-shadow: 0 0 20px rgba(102, 222, 225, .32); }
 .contact-form { justify-content: center; gap: 16px; padding: 36px 36px 36px 0; }
 .form-eyebrow { margin: 0 0 2px; color: var(--violet); font: 500 9px var(--mono); letter-spacing: 1px; }
 .contact-form label { color: #47516c; font-size: 10px; }
